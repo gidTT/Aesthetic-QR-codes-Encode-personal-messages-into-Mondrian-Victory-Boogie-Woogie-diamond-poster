@@ -3,7 +3,9 @@
 # mvbw-codec
 
 **Encode personal messages into Mondrian *Victory Boogie Woogie*-inspired diamond posters—and decode them back from PNGs or camera photos.**
-
+<p align="center">
+  <img src="dense.png" width="400" alt="Preview">
+</p>
 *Inspired by Loe M. G. Feijs's generative Victory Boogie Woogie algorithm (`LMG-Feijs`). Built by **AGY** (Antigravity).*
 
 ---
