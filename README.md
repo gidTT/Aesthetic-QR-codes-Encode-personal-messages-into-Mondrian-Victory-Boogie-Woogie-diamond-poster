@@ -72,6 +72,7 @@ python3 test_mvbw.py
 
 ### Running examples
 
+```bash
 $ python3  mvbw_codec.py encode \
 "Happy 60th Birthday, Éliza! May your days be full of color, music, curiosity, and bold adventures in 2ø27!" \
 -o longtext.png --svg
@@ -89,7 +90,7 @@ Wrote SVG: dense.svg
 
 $ python3 mvbw_codec.py decode dense.png
 —éñΩЖ中あ😀€♥漢字مرحباשלוםनमस्ते✓∞üößçøåλπδфяиния日本語한어ال界àèìòùáíóúñü
-
+``
 ---
 
 ## Project Files
