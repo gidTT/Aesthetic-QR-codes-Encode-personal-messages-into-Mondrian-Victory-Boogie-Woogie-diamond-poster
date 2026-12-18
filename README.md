@@ -6,7 +6,10 @@
 <p align="center">
   <img src="dense.png" width="400" alt="Preview">
 </p>
-*Inspired by Loe M. G. Feijs's generative Victory Boogie Woogie algorithm (`LMG-Feijs`). Built by **AGY** (Antigravity).*
+*Inspired by Loe M. G. Feijs's generative Victory Boogie Woogie algorithm (`LMG-Feijs` of which an improved version [written in Processing 4 and in Python] can be found in
+https://github.com/gidTT/Generator-for-aesthetic-Piet-Mondrian-Victory-Boogie-Woogie-diamonds-video-recording-paint-process)
+
+Built by **AGY** (Antigravity).*
 
 ---
 
